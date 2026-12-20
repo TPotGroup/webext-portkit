@@ -4,7 +4,11 @@ Use one asynchronous interface for WebExtension methods and events. This ESM pac
 
 ## Quick start
 
-Install with `pnpm add webext-portkit` and bundle the module with your extension.
+Install the public release and bundle the module with your extension.
+
+```sh
+pnpm add webext-portkit@https://github.com/TPotGroup/webext-portkit/releases/download/v0.1.0/webext-portkit-0.1.0.tgz
+```
 
 ```js
 import { createBridge } from "webext-portkit"
