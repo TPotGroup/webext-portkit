@@ -1,0 +1,13 @@
+{
+  "name": "webext-portkit",
+  "version": "0.1.0",
+  "description": "A small bridge for callback and Promise extension APIs, events and in-memory development ports",
+  "license": "MIT",
+  "repository": "github:TPotGroup/webext-portkit",
+  "type": "module",
+  "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" } },
+  "files": ["index.js", "index.d.ts"],
+  "sideEffects": false,
+  "scripts": { "test": "node --test test.mjs" },
+  "publishConfig": { "access": "public", "registry": "https://registry.npmjs.org/" }
+}
