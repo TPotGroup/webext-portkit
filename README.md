@@ -7,7 +7,7 @@ Use one asynchronous interface for WebExtension methods and events. This ESM pac
 Install the public release and bundle the module with your extension.
 
 ```sh
-pnpm add webext-portkit@https://github.com/TPotGroup/webext-portkit/releases/download/v0.1.0/webext-portkit-0.1.0.tgz
+pnpm add webext-portkit@https://github.com/TPotGroup/webext-portkit/releases/download/v0.1.1/webext-portkit-0.1.1.tgz
 ```
 
 ```js
@@ -42,3 +42,5 @@ Use fixed API paths. Never pass untrusted messages directly to call or listen. E
 Run `pnpm test` with Node.js 22 or later. Tests use simulated namespaces. Check the required methods and permissions in each target browser before release.
 
 MIT license.
+
+With TypeScript installed, run `tsc --strict --noEmit --module nodenext --target es2022 test-types.ts` to check consumer types.

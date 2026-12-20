@@ -9,7 +9,7 @@ export interface ExtensionBridge {
 }
 
 export function createBridge(
-  sources?: { browser?: unknown, chrome?: unknown },
+  sources?: typeof globalThis | { browser?: unknown, chrome?: unknown },
   required?: readonly string[]
 ): ExtensionBridge | undefined
 
